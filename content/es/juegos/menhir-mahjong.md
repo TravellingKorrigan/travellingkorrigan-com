@@ -33,7 +33,7 @@ screenshots:
 
 Menhir Mahjong es el mahjong solitario clásico, con las reglas de siempre: empareja dos fichas libres iguales hasta despejar el tablero. Lo que cambia es el ambiente.
 
-Las fichas son pizarras cuadradas. Los tres palos son armiños, trisqueles y conchas. Los vientos son cuatro puntos cardinales, y los dragones pasan a ser un menhir, un dolmen y un faro. Las flores son tojo, brezo, retama y hortensia, y las estaciones son el tiempo bretón: sol, lluvia, viento y arcoíris.
+Las fichas son pizarras, como las de los tejados bretones. Los tres palos son armiños, trisqueles y conchas. Los vientos son cuatro puntos cardinales, y los dragones pasan a ser un menhir, un dolmen y un faro. Las flores son tojo, brezo, retama y hortensia, y las estaciones son el tiempo bretón: sol, lluvia, viento y arcoíris.
 
 Los tableros toman la forma de lugares bretones: el túmulo de Barnenez, los alineamientos de Carnac, un crómlech, un dolmen y un faro, además de la Tortuga clásica. Cada uno existe en vertical y en horizontal, para que encaje en tu móvil lo sujetes como lo sujetes.
 

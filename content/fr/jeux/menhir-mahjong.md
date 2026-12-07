@@ -33,7 +33,7 @@ screenshots:
 
 Menhir Mahjong, c’est le mahjong solitaire classique, avec les règles inchangées : associez deux tuiles libres identiques jusqu’à vider le plateau. Ce qui change, c’est le décor.
 
-Les tuiles sont des ardoises carrées. Les trois familles sont les hermines, les triskels et les coquillages. Les vents sont quatre points cardinaux, et les dragons deviennent un menhir, un dolmen et un phare. Les fleurs sont l’ajonc, la bruyère, le genêt et l’hortensia, et les saisons sont la météo bretonne : soleil, pluie, vent et arc-en-ciel.
+Les tuiles sont des ardoises, comme sur les toits bretons. Les trois familles sont les hermines, les triskels et les coquillages. Les vents sont quatre points cardinaux, et les dragons deviennent un menhir, un dolmen et un phare. Les fleurs sont l’ajonc, la bruyère, le genêt et l’hortensia, et les saisons sont la météo bretonne : soleil, pluie, vent et arc-en-ciel.
 
 Les plateaux prennent la forme de lieux bretons : le cairn de Barnenez, les alignements de Carnac, un cromlech, un dolmen et un phare, plus la Tortue classique. Chacun existe en vertical et en horizontal, pour s’adapter à votre téléphone quel que soit le sens où vous le tenez.
 

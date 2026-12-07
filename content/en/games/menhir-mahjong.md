@@ -33,7 +33,7 @@ screenshots:
 
 Menhir Mahjong is classic mahjong solitaire, with the rules unchanged: match two identical free tiles until the board is clear. The setting is what changes.
 
-The tiles are square slates. The three suits are ermines, triskels and shells. The winds are four compass points, and the dragons become a menhir, a dolmen and a lighthouse. The flowers are gorse, heather, broom and hydrangea, and the seasons are Breton weather: sun, rain, wind and a rainbow.
+The tiles are slates, like those on a Breton roof. The three suits are ermines, triskels and shells. The winds are four compass points, and the dragons become a menhir, a dolmen and a lighthouse. The flowers are gorse, heather, broom and hydrangea, and the seasons are Breton weather: sun, rain, wind and a rainbow.
 
 The boards take their shapes from Breton places: the Barnenez cairn, the Carnac alignments, a stone circle, a dolmen and a lighthouse, plus the classic Turtle. Each one comes upright and sideways, so it fits your phone whichever way you hold it.
 
