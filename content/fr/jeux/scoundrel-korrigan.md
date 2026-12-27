@@ -11,6 +11,8 @@ status: beta
 permalink: /fr/jeux/scoundrel-korrigan/
 card_image: /img/games/scoundrel-korrigan/icon.webp
 image: /img/games/scoundrel-korrigan/social-card.jpg
+play_url: https://travellingkorrigan.com/games/scoundrel/
+play_note: La bêta fonctionne dans tout navigateur récent, sur téléphone ou ordinateur. Des choses peuvent encore changer avant la sortie.
 release_note: Scoundrel Korrigan est en bêta. Il sera gratuit et jouable dans votre navigateur, sans compte et sans connexion. Son adresse n’est pas encore en ligne.
 screenshots:
   - src: /img/games/scoundrel-korrigan/game-fr.jpg
