@@ -11,9 +11,8 @@ status: beta
 permalink: /games/scoundrel-korrigan/
 card_image: /img/games/scoundrel-korrigan/icon.webp
 image: /img/games/scoundrel-korrigan/social-card.jpg
-play_url: https://scoundrel-korrigan.travellingkorrigan.com/
+play_url: https://korrigan-scoundrel.cleverapps.io/
 play_note: The beta runs in any modern browser, on a phone or a computer. Things may still change before the release.
-release_note: Scoundrel Korrigan is in beta. It will be free and playable in your browser, with no account and no connection. Its address is not online yet.
 screenshots:
   - src: /img/games/scoundrel-korrigan/game-en.jpg
     alt: A shark, a hammer, a candle and a kouign-amann on the moor among the standing stones.

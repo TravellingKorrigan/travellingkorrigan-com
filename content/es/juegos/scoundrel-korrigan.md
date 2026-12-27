@@ -11,9 +11,8 @@ status: beta
 permalink: /es/juegos/scoundrel-korrigan/
 card_image: /img/games/scoundrel-korrigan/icon.webp
 image: /img/games/scoundrel-korrigan/social-card.jpg
-play_url: https://scoundrel-korrigan.travellingkorrigan.com/
+play_url: https://korrigan-scoundrel.cleverapps.io/
 play_note: La beta funciona en cualquier navegador moderno, en un teléfono o en un ordenador. Todavía puede cambiar antes del lanzamiento.
-release_note: Scoundrel Korrigan está en beta. Será gratuito y se podrá jugar en el navegador, sin cuenta y sin conexión. Su dirección aún no está en línea.
 screenshots:
   - src: /img/games/scoundrel-korrigan/game-es.jpg
     alt: Un tiburón, un martillo, una vela y un kouign-amann en el páramo de los menhires.
