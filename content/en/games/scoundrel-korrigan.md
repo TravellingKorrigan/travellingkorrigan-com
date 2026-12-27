@@ -11,7 +11,7 @@ status: beta
 permalink: /games/scoundrel-korrigan/
 card_image: /img/games/scoundrel-korrigan/icon.webp
 image: /img/games/scoundrel-korrigan/social-card.jpg
-play_url: https://travellingkorrigan.com/games/scoundrel/
+play_url: https://scoundrel-korrigan.travellingkorrigan.com/
 play_note: The beta runs in any modern browser, on a phone or a computer. Things may still change before the release.
 release_note: Scoundrel Korrigan is in beta. It will be free and playable in your browser, with no account and no connection. Its address is not online yet.
 screenshots:
