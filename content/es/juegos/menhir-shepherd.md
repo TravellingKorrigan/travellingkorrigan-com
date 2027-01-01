@@ -13,6 +13,7 @@ card_image: /img/games/menhir-shepherd/icon.webp
 image: /img/games/menhir-shepherd/social-card.jpg
 play_url: https://menhir-shepherd.travellingkorrigan.com/
 play_note: La beta funciona en cualquier navegador moderno, en un teléfono o en un ordenador. Todavía puede cambiar antes del lanzamiento, el nombre incluido.
+itch_io: https://travellingkorrigan.itch.io/menhir-shepherd
 google_play: ''
 app_store: ''
 release_note: Menhir Shepherd todavía está en desarrollo. Será gratis en Google Play y en la App Store, y se podrá jugar en el navegador, sin cuenta y sin conexión.
