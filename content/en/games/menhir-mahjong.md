@@ -13,6 +13,7 @@ card_image: /img/games/menhir-mahjong/icon.webp
 image: /img/games/menhir-mahjong/social-card.jpg
 play_url: https://menhir-mahjong.travellingkorrigan.com/
 play_note: The beta runs in any modern browser, on a phone or a computer. Things may still change before the release on Google Play.
+itch_io: https://travellingkorrigan.itch.io/menhir-mahjong
 google_play: ''
 app_store: ''
 release_note: Menhir Mahjong is still in development. It will be free on Google Play and playable in your browser, with no account and no connection needed.

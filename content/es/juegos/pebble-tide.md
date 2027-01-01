@@ -13,6 +13,7 @@ card_image: /img/games/pebble-tide/icon.webp
 image: /img/games/pebble-tide/social-card.jpg
 play_url: https://pebble-tide.travellingkorrigan.com/
 play_note: La beta funciona en cualquier navegador moderno, en un teléfono o en un ordenador. Todavía puede cambiar antes del lanzamiento en Google Play.
+itch_io: https://travellingkorrigan.itch.io/pebble-tide
 google_play: ''
 app_store: ''
 release_note: Pebble Tide todavía está en desarrollo. Será gratis en Google Play y se podrá jugar en el navegador, sin cuenta y sin conexión.
